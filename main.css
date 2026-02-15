@@ -1,0 +1,78 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    width: 100%;
+    font-family: sans-serif;
+    background-color: #23262F;
+}
+section{
+    padding: 4rem 0;
+}
+.text{
+    padding: 2rem 0;
+}
+.text h1{
+font-weight: 700;
+font-size: 48px;
+line-height: 56px;
+letter-spacing: -2%;
+text-align: center;
+color: #FCFCFD;
+}
+.text p{
+font-weight: 400;
+font-size: 16px;
+line-height: 24px;
+letter-spacing: 0%;
+text-align: center;
+color: #B1B5C3;
+}
+.medium{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+.qw p{
+font-weight: 600;
+font-size: 24px;
+line-height: 32px;
+letter-spacing: 0%;
+text-align: center;
+color: #FCFCFD;
+}
+.we p{
+font-weight: 600;
+font-size: 24px;
+line-height: 32px;
+letter-spacing: 0%;
+text-align: center;
+color: #FCFCFD;
+}
+.er p{
+    font-weight: 600;
+font-size: 24px;
+line-height: 32px;
+letter-spacing: 0%;
+text-align: center;
+color: #FCFCFD;
+}
+@media(max-width:372px){
+    section{
+             display: grid;
+    grid-template-columns:repeat(1,1fr) ;
+    gap: 30px;
+    align-items: center;
+    text-align: center;
+    padding: 60px;
+    padding: 50px;
+    }
+    .medium{
+        display: grid;
+        grid-template-columns: repeat(1,1fr);
+        align-items: center;
+        gap: 30px;
+    }
+}
